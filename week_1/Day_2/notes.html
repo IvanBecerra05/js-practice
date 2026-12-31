@@ -1,0 +1,78 @@
+<!doctype html>
+
+<html>
+  <body>
+    <h1>Notes day two</h1>
+    <!---
+
+    STATEMENTS
+
+    statements are syntax constructs and commands that perform actions. 
+    weve already seen a statement, alert('hello, world!'), which shows the message "hello, world!". 
+    we can have as many statements in our code as we want. statements can be separated with a semicolon. 
+    for example, here we split "Hello world" into two alerts:
+    --->
+
+    <script>
+      alert("Hello");
+      alert("World");
+    </script>
+
+    <!--
+    usually, statements are written on separate lines to make the code more readable. 
+    --->
+
+    <script>
+      alert("Hello");
+      alert("World");
+    </script>
+
+    <!--
+
+    SEMICOLONS
+    
+    a semicolon may be omitted in most cases when a line break exists. 
+    this would also work:
+    -->
+
+    <script>
+      alert("Hello");
+      alert("World");
+    </script>
+
+    <!--
+    here, javascript interprets the line break as an "implicit" semicolon. this is called an automatic semicolon insertion. 
+    in most cases, a newline implies a semicolon. but in most cases doesnt mean always. 
+    there are cases where a newline does not mean a semicolon. for example: 
+
+    alert(3 +
+    1
+    + 2); 
+
+    the code outputs 6 because javascript does not insert semicolons here. it is intuitively obvious that if the line ends with a plus "+", 
+    then it is an "incomplete expression", so a semicolon there would be incorrect. and in this case, that works as intended. 
+    but there are situations where javascript "falls" to assume a semicolon where it is really needed. 
+
+    EXAMPLE
+
+    correct code: 
+    alert("Hello"); 
+    [1, 2].forEach(alert);
+
+    it shows "Hello", then 1, then 2
+
+    now lets remove the semicolon after the alert:
+    alert("Hello")
+    [1, 2].forEach(alert);
+
+    if we run this code, only the first Hello shows, and there is an error, there is no numbers anymore. 
+    thats because javascript does not assume a semicolon before square brackets [...]. 
+    so the code in the last example is threated as a single statement. 
+    -->
+
+    <script>
+      alert("Hello")
+      [1, 2].forEach(alert);
+    </script>
+  </body>
+</html>
