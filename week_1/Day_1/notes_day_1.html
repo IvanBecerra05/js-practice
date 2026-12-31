@@ -1,0 +1,96 @@
+
+<!---
+
+SUMMARY
+- Javascript was initially created as a browser-only language, but it is now used in many other environments as well. 
+- Today, Javascript has a unique position as the most widely-adopted browser language, fully integrated with HTML/CSS.
+- There are many languages that get "transpiled" to Javascript and provide certain features. It is recommended to take a look at theme, at least briefly, after mastering Javascript. 
+
+IDE (Integrated Development Environment)
+Loads the proyect (witch can be many files), allows navigation between files, provides autocompletion based on the whole proyect (not just the opened file), 
+and integrates with a version management system (like git), a testing environment, and other proyect level stuff. 
+
+Lightweight editors
+They are not as powerful as IDEs, but they are fast, elegant and simple. 
+They are mainly used to open and edit a file instantly. 
+
+
+EXAMPLE CODE
+
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <p>Before the script...</p>
+
+    <script>
+        alert( 'Hello, world!' );
+    </script>
+
+    <p>...After the script.</p>
+</body>
+</html>
+--->
+
+<!--
+<script type="text/javascript">
+    
+</script>
+
+if we have a lot of javascript code, we can put it into a separate file. 
+scripts files are attached to HTML with the src attribute:
+<script src="path/to/script.js"></script>
+
+we can give full URL as well. For instance: 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.11/lodash.js"></script>
+
+to attach several scripts, use multiple tags: 
+<script src="/js/script1.js"></script>
+<script src="/js/script2.js"></script>
+...
+
+
+AS A RULE:
+only the simplest scripts are put into HTML. more complex ones reside in separate files. 
+the benefit of a separate file is that the browser will download it and store it in its cache. 
+other pages that reference the same script will take it from the cache insted of downloading it, so the file is actually downloaded only once. 
+that reduces traffic and makes pages faster. 
+
+
+a single <script></script> tag cant have both the src attribute and code inside. 
+
+this wont work: 
+<script src="file.js">
+    alert(1);
+</script>
+
+we must choose either an external file or a regular script with code. 
+the example above can be split into two scripts to work:
+<script src="file.js"></script>
+<script>
+    alert(1);
+</script>
+
+SUMMARY 
+- we can use <script> tag to add javascript code to a page. 
+- the type and language attributes are not required. 
+- a script in an external file can be inserted with <script src="path/to/script.js"></script>.
+
+
+-->
+
+
+EXERCISE:
+
+
+<!DOCTYPE html>
+
+<html>
+
+<body>
+
+    <script src="alert.js"></script>
+</body>
+
+</html>
