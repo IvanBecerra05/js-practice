@@ -91,5 +91,63 @@ case matters, variables named apple and APPLE are two different variables.
 there is a list of reserved words, which cannot be used as variable names because they are used by the language itself. 
 for example: let, class, return and function are reserved. 
 
+Normally we need to define a variable before using it. but in the old times, it was technically posible to create a variable by
+a mere assigment of the value without using let. this still works now if we dont put use strict in our scripts to maintain 
+compatibilitiy with the old scripts. 
+
+num = 5; 
+
+alert(num);
+
+but this is a bad practice. 
+
+
+CONSTANTS
+
+to declare a constant variable, use const insted of let: 
+
+const myBirthday = '18.04.1982';
+
+variables declared using const are called constants, they cannot be reassigned, an attempt to do so would cause an error. 
+
+
+UPPERCASE CONSTANTS
+
+there is a widespread practice to use constants as alises for difficult-to-remember values that are known before executions. 
+
+for instance, lets make constants for colors in so-called "web" format:
+
+const COLOR_RED = "#F00";
+const COLOR_GREEN = "#0F0";
+const COLOR_BLUE = "#00F";
+const COLOR_ORANGE = "#FF7F00";
+
+and when we need to pick a color:
+let color = COLOR_ORANGE; 
+alert(color);
+
+SUMMARY
+
+we can declare variables to store data by using the var, let or const keywords.
+
+- let is a modern variable declaration 
+- var is an old school variable declaration 
+- const is like let but the variable value cant be changed. 
+
+variables should be named in a way that allows us to easily undersstand whats inside them. 
+
 */
+
+let name = "John";
+let admin;
+
+admin = name; 
+
+let planetEarth; 
+let nameCurrentVisitor; 
+
+const BIRTHDAY = '18.04.1982';
+const age = someCode(BIRTHDAY);
+
+alert(admin);
 
